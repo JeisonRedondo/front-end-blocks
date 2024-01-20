@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tags */
+body{
+    width: 100vw;
+    height: 100vh;
+}
+h1{
+    padding: 10px;
+    font-size: 40px;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: whitesmoke;
+    border-bottom: solid gainsboro 1px;
+}
+main{
+    width:95vw;
+    height: 80vh;
+    margin: 0 auto;    
+
+    background-color: rgba(14, 8, 74, 0.1);
+    border-radius: 20px;
+}
+/* Specific Tags */
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+li a{
+    color: black;
+}
+li a:hover{
+    text-decoration:underline  ;
+}
