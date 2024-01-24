@@ -1,7 +1,30 @@
-let search = document.getElementById("gift-search")
+let search = document.getElementById("gift-search");
 
-const searchDiv = document.createElement('div');
-const textDiv = document.createTextNode("Esta es la prueba de entrada")
+const imageArray = [
+  {
+    url: "https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg",
+    alt: "A cat",
+  },
+  {
+    url: "https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg",
+    alt: "A cat",
+  },
+];
 
-searchDiv.appendChild(textDiv);
-search.appendChild(searchDiv);
+console.log(imageArray);
+
+function addImage() {
+    imageArray.map(gift => {
+        
+        const figure = document.createElement("figure");
+        const img = document.createElement("img");
+        img.src = gift.url;
+        img.alt = gift.alt;
+      
+        figure.appendChild(img);
+      
+        search.appendChild(figure);
+    });
+}
+
+addImage();
