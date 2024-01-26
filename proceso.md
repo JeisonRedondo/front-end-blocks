@@ -15,7 +15,14 @@
 - Cargar el array en el section (listo)[LU]
 
 ### Cargando gifts
-- Prueba de conexion para el api
-- Obtener la informacion del api
-- Cargarla en el array 
-- Mostrarla en el section
+- Prueba de conexion para el api (listo con xml y con fetch)
+- Obtener la informacion del api (listo)
+- Cargarla en el array  (listo)
+- Mostrarla en el section (listo)
+
+### Generando Busquedas con el search
+- Crear un input con su label
+- Mandar su informacion a js
+- Hacer la peticion a la API
+- Cargar la respuesta en el array 
+- Mostrar la respuesta
