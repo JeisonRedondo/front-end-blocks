@@ -28,7 +28,7 @@ nav{
 }
 main{
     width:95vw;
-    height: 80vh;
+    height:auto;
     margin: 0 auto;    
 
     background-color: rgba(14, 8, 74, 0.1);
@@ -55,9 +55,24 @@ li a{
 li a:hover{
     text-decoration:underline  ;
 }
+
+#main-section {
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
 #gift-search {
     display: flex;
     padding: 5px;
     gap: 10px;
     flex-wrap: wrap;
+}
+
+.div-input_search{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    padding: 20px;
 }

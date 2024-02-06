@@ -21,8 +21,8 @@
 - Mostrarla en el section (listo)
 
 ### Generando Busquedas con el search
-- Crear un input con su label
-- Mandar su informacion a js
+- Crear un input con su label (listo)
+- Mandar su informacion a js 
 - Hacer la peticion a la API
 - Cargar la respuesta en el array 
 - Mostrar la respuesta
