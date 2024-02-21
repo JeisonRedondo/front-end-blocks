@@ -12,7 +12,7 @@
 - Generar un css para imagen (listo)
 - Agregar imagen de prueba (listo)
 - Generar un array de prueba (listo)
-- Cargar el array en el section (listo)[LU]
+- Cargar el array en el section (listo)
 
 ### Cargando gifts
 - Prueba de conexion para el api (listo con xml y con fetch)
@@ -22,7 +22,14 @@
 
 ### Generando Busquedas con el search
 - Crear un input con su label (listo)
-- Mandar su informacion a js 
-- Hacer la peticion a la API
-- Cargar la respuesta en el array 
-- Mostrar la respuesta
+- Mandar su informacion a js (listo)
+- Hacer la peticion a la API (listo)
+- Cargar la respuesta en el array (listo)
+- Mostrar la respuesta (listo)[LU]
+
+### Creando Botones para nuevas vistas
+- Crear los botones para activar las vistas(listo)
+- Generar estilos de los botones(listo)
+- Implementar el eventListener para los botones
+- Probar la activacion de los botones
+- Trasladar el js del primer proyect-block  a un archivo externo 

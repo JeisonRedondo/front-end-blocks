@@ -44,6 +44,12 @@ figure {
     overflow: hidden;
     border-radius: 10px;
 }
+button{
+    padding:10px;
+
+    text-decoration: none;
+    border-radius: 10px;
+}
 /* Specific Tags */
 nav ul {
     display: flex;
@@ -67,6 +73,16 @@ li a:hover{
     padding: 5px;
     gap: 10px;
     flex-wrap: wrap;
+}
+
+.main__buttons-section{
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center
+;    align-items: center;
+    min-width: 300px;
+    gap: 10px;
 }
 
 .div-input_search{
