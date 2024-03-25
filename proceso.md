@@ -30,6 +30,13 @@
 ### Creando Botones para nuevas vistas
 - Crear los botones para activar las vistas(listo)
 - Generar estilos de los botones(listo)
-- Implementar el eventListener para los botones
-- Probar la activacion de los botones
-- Trasladar el js del primer proyect-block  a un archivo externo 
+- Implementar el eventListener para los botones(listo)
+- Probar la activacion de los botones (listo)
+- Trasladar el js del primer proyect-block  a un archivo externo (listo)
+
+### Integrando las funciones de cada Boton 
+- Revisar la ejecucion de la Pagina GiftPage (listo)
+- Agregar la ejecucion de la pagina a el boton (listo)
+  ###### Agregue un IntersectionObserverpara mejorar la carga de los gifts
+- Empezar con los otros blocks 
+- Verificar la funcionalidad
