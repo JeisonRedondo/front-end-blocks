@@ -1,14 +1,23 @@
 //Obteniendo el elemento de la pagina
+let todosArray = [
+  {
+    text: "Este es el primer todo",
+  },
+];
+
 let page = document.getElementById("main-section");
 
+//---------- >>> Aqui estoy creando la pagina todopage
 function createTodoPage() {
-  createTodo();
+  page.innerHTML = "";
+  todosArray.forEach((todoText) => createTodo(todoText.text));
   createTaskButton();
 }
 
-function createTodo() {
+// ##### Creador de todos
+function createTodo(todoText) {
   const label = document.createElement("label");
-  label.innerText = "este es el label ";
+  label.innerText = todoText;
   label.classList.add("task-label");
 
   const todoInput = document.createElement("input");
@@ -19,6 +28,7 @@ function createTodo() {
   page.appendChild(label);
 }
 
+// ##### Creador del boton de anadir todos
 function createTaskButton() {
   let createTask = document.createElement("buttton");
   createTask.setAttribute("id", "create-task");
@@ -31,6 +41,7 @@ function createTaskButton() {
   page.appendChild(createTask);
 }
 
+// ######## presentación de la creacion de todos
 function createNewTask() {
   const label = document.createElement("label");
   label.innerText = "Add text for the new Todo: ";
@@ -47,6 +58,11 @@ function createNewTask() {
     if (inputValue !== null && inputValue !== "") {
     }
     console.log("Estas creando un todo: ", inputValue);
+    const newTodo = {
+      text: inputValue,
+    };
+    todosArray.push(newTodo);
+    createTodoPage();
   });
 
   let todoBox = document.createElement("article");

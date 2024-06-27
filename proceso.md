@@ -53,6 +53,7 @@
 
 - Crear el diseño básico de un todo(listo)
 - Crear el boton de addTodo(Listo)
-- Generar la función para crear un todo(Empezando)
-- Guardar el todo en un array
+- Generar la función para crear un todo(Listo)
+- Crear el array para guardar los todo(Listo)
+- Guardar el todo en un array(Listo)
 - Poder modificar y eliminar un todo
