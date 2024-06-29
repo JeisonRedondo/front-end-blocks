@@ -64,10 +64,12 @@ li a:hover {
 
 #main-section {
   display: flex;
-  padding: 5px;
-  gap: 10px;
+  padding: 25px;
+  gap: 30px;
   flex-wrap: wrap;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 #gift-search {
   display: flex;

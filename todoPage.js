@@ -2,6 +2,7 @@
 let todosArray = [
   {
     text: "Este es el primer todo",
+    id: 1,
   },
 ];
 
@@ -10,22 +11,38 @@ let page = document.getElementById("main-section");
 //---------- >>> Aqui estoy creando la pagina todopage
 function createTodoPage() {
   page.innerHTML = "";
-  todosArray.forEach((todoText) => createTodo(todoText.text));
+  todosArray.forEach((todo) => createTodo(todo));
   createTaskButton();
 }
 
 // ##### Creador de todos
-function createTodo(todoText) {
+function createTodo(todo) {
+  const container = document.createElement("article");
+  container.setAttribute("id", todo.id);
+
   const label = document.createElement("label");
-  label.innerText = todoText;
+  label.innerText = todo.text;
   label.classList.add("task-label");
 
   const todoInput = document.createElement("input");
   todoInput.type = "checkbox";
   todoInput.setAttribute("id", `todo${1}`);
+
+  const closeButton = document.createElement("button");
+  closeButton.innerText = "x";
+  closeButton.setAttribute("id", todo.id);
+  closeButton.addEventListener("click", (event) => {
+    console.log("Eliminando Todo", parseInt(event.target.id));
+    let indexObjective = parseInt(event.target.id);
+    todosArray.splice(indexObjective - 1, 1);
+    createTodoPage();
+  });
+
   label.appendChild(todoInput);
 
-  page.appendChild(label);
+  container.appendChild(label);
+  container.appendChild(closeButton);
+  page.appendChild(container);
 }
 
 // ##### Creador del boton de anadir todos
@@ -58,8 +75,10 @@ function createNewTask() {
     if (inputValue !== null && inputValue !== "") {
     }
     console.log("Estas creando un todo: ", inputValue);
+    let indexTodo = todosArray.length + 1;
     const newTodo = {
       text: inputValue,
+      id: indexTodo,
     };
     todosArray.push(newTodo);
     createTodoPage();
