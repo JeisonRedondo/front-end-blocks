@@ -122,3 +122,30 @@ input {
   border-radius: 10px;
   padding: 10px;
 }
+
+.todo-completed {
+  text-decoration: overline;
+}
+
+/*Estilos para el reproductor de musica*/
+.player-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.play-button {
+  padding: 5px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.progress-bar {
+  width: 100%;
+  cursor: pointer;
+}
+
+.volume-control {
+  width: 20%;
+  cursor: pointer;
+}

@@ -57,3 +57,10 @@
 - Crear el array para guardar los todo(Listo)
 - Guardar el todo en un array(Listo)
 - Poder modificar y eliminar un todo(Listo)
+
+### Desarrollando el reproductor
+
+- Crear el diseño basico de el reproductor
+- Crear el botón de agregar las canciones
+- Desarrollar la función para cargar las canciones
+- Verificar la funcionalidad de la funcion
