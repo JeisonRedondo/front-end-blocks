@@ -17,11 +17,9 @@ function chargedMusicButton() {
   input.type = "file";
   input.id = "soundFile";
   input.accept = "audio/*";
+  input.multiple = true;
 
   input.onchange = function () {
-    //(console.log(input.files[0]);
-    //console.log(this.value);
-
     let reader = new FileReader();
     reader.readAsDataURL(input.files[0]);
     reader.onloadend = (event) => {
